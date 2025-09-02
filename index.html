@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Parking Lot</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container">
+      <h1>Smart Parking Lot</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#parking">Parking Slots</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Landing Page -->
+  <section id="home">
+    <h2>Smart Parking System</h2>
+    <p>Real-Time Parking Availability Made Simple</p>
+    <a href="#parking">Check Parking Slots</a>
+  </section>
+
+  <!-- Parking Slots -->
+  <section id="parking">
+    <h3 class="section-title">Available Parking Slots</h3>
+    <div class="parking-grid">
+      <div class="slot-card" data-status="available">
+        <i class="fas fa-car available"></i>
+        <h4>Slot 1</h4>
+        <p class="status available">Available</p>
+      </div>
+      <div class="slot-card" data-status="occupied">
+        <i class="fas fa-car occupied"></i>
+        <h4>Slot 2</h4>
+        <p class="status occupied">Occupied</p>
+      </div>
+      <div class="slot-card" data-status="available">
+        <i class="fas fa-car available"></i>
+        <h4>Slot 3</h4>
+        <p class="status available">Available</p>
+      </div>
+      <div class="slot-card" data-status="occupied">
+        <i class="fas fa-car occupied"></i>
+        <h4>Slot 4</h4>
+        <p class="status occupied">Occupied</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3 class="section-title">Contact Us</h3>
+    <p>Have questions or want to collaborate? Reach out to us!</p>
+    <a href="mailto:smartparking@example.com">Email Us</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h3 class="section-title">About This Project</h3>
+    <p>
+      The Smart Parking System uses IoT sensors to provide real-time parking availability, 
+      reducing congestion and saving time for users. This demo website shows a simplified 
+      version of the actual IoT-based project.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Smart Parking Lot. All rights reserved.</p>
+    <p><a href="https://github.com/yourusername">GitHub</a></p>
+  </footer>
+
+  <!-- JavaScript for Dummy Real-Time Updates -->
+  <script>
+    const slots = document.querySelectorAll('.slot-card');
+    setInterval(() => {
+      slots.forEach(slot => {
+        const status = Math.random() > 0.5 ? 'available' : 'occupied';
+        const icon = slot.querySelector('i');
+        const statusText = slot.querySelector('.status');
+
+        if (status === 'available') {
+          icon.classList.remove('occupied');
+          icon.classList.add('available');
+          statusText.textContent = 'Available';
+          statusText.classList.remove('occupied');
+          statusText.classList.add('available');
+        } else {
+          icon.classList.remove('available');
+          icon.classList.add('occupied');
+          statusText.textContent = 'Occupied';
+          statusText.classList.remove('available');
+          statusText.classList.add('occupied');
+        }
+      });
+    }, 3000); // Update every 3 seconds
+  </script>
+</body>
+</html>
