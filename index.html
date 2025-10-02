@@ -1,84 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Smart Parking Lot</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <header>
-    <div class="container">
-      <h1>Smart Parking Lot</h1>
-      <nav id="navcontainer">
-        <a href="#home">Home</a>
-        <a href="#parking">Parking Slots</a>
-        <a href="#about">About</a>
-      </nav>
-      <div id="menuicon">
-        <i class="fa-solid fa-bars"></i>
-      </div>
-    </div>
-  </header>
-
-  
-
-  <!-- Landing Page -->
-  <section id="home">
-    <h2>Smart Parking System</h2>
-    <p>Real-Time Parking Availability Made Simple</p>
-    <a href="#parking">Check Parking Slots</a>
-  </section>
-
-  <!-- Parking Slots -->
-  <section id="parking">
-    <h3 class="section-title">Available Parking Slots</h3>
-    <div class="parking-grid">
-      <div class="slot-card" data-status="available">
-        <i class="fas fa-car available"></i>
-        <h4>Slot 1</h4>
-        <p class="status available">Available</p>
-      </div>
-      <div class="slot-card" data-status="occupied">
-        <i class="fas fa-car occupied"></i>
-        <h4>Slot 2</h4>
-        <p class="status occupied">Occupied</p>
-      </div>
-      <div class="slot-card" data-status="available">
-        <i class="fas fa-car available"></i>
-        <h4>Slot 3</h4>
-        <p class="status available">Available</p>
-      </div>
-      <div class="slot-card" data-status="occupied">
-        <i class="fas fa-car occupied"></i>
-        <h4>Slot 4</h4>
-        <p class="status occupied">Occupied</p>
-      </div>
-    </div>
-  </section>
-
- 
-
-  <!-- About -->
-  <section id="about" >
-    <h3 class="section-title">About This Project</h3>
-    <p>
-      The Smart Parking System uses IoT sensors to provide real-time parking availability, 
-      reducing congestion and saving time for users. This demo website shows a simplified 
-      version of the actual IoT-based project.
-    </p>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Smart Parking Lot. All rights reserved.</p>
-    <p><a href="https://github.com/yourusername">GitHub</a></p>
-  </footer>
-
-
+  <h1>🚗 Smart Parking Lot (ESP32 Live)</h1>
+  <div id="status" class="status">Connecting…</div>
+  <div id="slots" class="slots-container"></div>
+  <pre id="raw" style="margin-top:16px; opacity:.8; font-size:12px;"></pre>
+  <script src="script.js"></script>
 </body>
 </html>
